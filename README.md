@@ -1,5 +1,17 @@
 # AI Coding Harness
 
+**A minimal AI coding-agent CLI in Go — bring your own key, any OpenAI-compatible provider, three file tools, no black box.**
+
+[![Go](https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go&logoColor=white)](#)
+[![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![BYOK](https://img.shields.io/badge/LLM-any%20OpenAI--compatible%20provider-blueviolet)](#)
+
+> **Quick start**
+> ```bash
+> go build -o aiharness . && ./aiharness run --api-key $OPENROUTER_KEY
+> ```
+> Works with OpenRouter, OpenAI, Gemini, Groq, Mistral, Together AI, and local Ollama.
+
 Minimal AI coding agent CLI built with Go and Cobra.
 
 Implements the agentic loop described in [The Emperor Has No Clothes](https://www.mihaileric.com/The-Emperor-Has-No-Clothes/) by Mihail Eric.
@@ -41,14 +53,14 @@ The `.exe` extension is required on Windows.
 ## Install
 
 ```bash
-go install github.com/anomalyco/aiharness@latest
+go install github.com/nikhil3113/ai-harness@latest
 ```
 
 Or clone and build:
 
 ```bash
-git clone https://github.com/anomalyco/aiharness.git
-cd aiharness
+git clone https://github.com/nikhil3113/ai-harness.git
+cd ai-harness
 
 # Linux/macOS
 go build -o aiharness .
@@ -104,7 +116,7 @@ ai-harness/
 ├── llm.go       // LLM client and API calls
 ├── tools.go     // File system tools implementation
 ├── agent.go     // Agent loop and tool call parsing
-└── commands.go  // Cobra command definitions
+└── system-prompt.go // System prompt for the agent
 ```
 
 ## Supported Providers
